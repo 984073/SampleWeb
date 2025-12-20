@@ -77,6 +77,6 @@ pipeline {
         //           dotnet publish -c Release
         //         '''
         //     }
-        // }     
+        // } 
     }
 }
