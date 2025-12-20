@@ -8,7 +8,7 @@ pipeline {
 
     environment {
         BUILD_LOCATION = 'pr-merge-block'
-    }
+    } 
 
     stages {
 
